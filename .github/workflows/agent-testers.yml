@@ -521,16 +521,26 @@ jobs:
           GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}
         run: bash scripts/bug_report.sh
 
-      # Afiyah: Vercel previews sit behind a login, so a fix branch is tested by serving it
-      # on the runner itself. web_url = http://127.0.0.1:8765/barakah.html turns this on;
-      # app-under-test.txt names the public repo, the branch and the folder to serve.
+      # Afiyah: Vercel previews sit behind a login and the app repo is private, so a fix
+      # branch is tested by serving it on the runner itself.
+      # web_url = http://127.0.0.1:8765/barakah.html turns this on; app-under-test.txt names
+      # the repo, the branch and the folder to serve. APP_DEPLOY_KEY is a read-only deploy
+      # key of that repo; it is deleted from the runner before the agent starts, and only
+      # the served folder is kept.
       - name: Serve the app under test from its branch
         if: startsWith(inputs.web_url, 'http://127.0.0.1:8765')
+        env: { APP_DEPLOY_KEY: "${{ secrets.APP_DEPLOY_KEY }}" }
         run: |
           read -r REPO REF DIR < app-under-test.txt
-          git clone -q --depth 1 --branch "$REF" "https://github.com/$REPO.git" "$RUNNER_TEMP/app"
-          cd "$RUNNER_TEMP/app/$DIR"
-          git log --oneline -1
+          KEY="$RUNNER_TEMP/app_key"
+          printf '%s
+' "$APP_DEPLOY_KEY" > "$KEY"; chmod 600 "$KEY"
+          GIT_SSH_COMMAND="ssh -i $KEY -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"             git clone -q --depth 1 --branch "$REF" "git@github.com:$REPO.git" "$RUNNER_TEMP/app"
+          rm -f "$KEY"
+          git -C "$RUNNER_TEMP/app" log --format=%h -1
+          mv "$RUNNER_TEMP/app/$DIR" "$RUNNER_TEMP/site"
+          rm -rf "$RUNNER_TEMP/app"
+          cd "$RUNNER_TEMP/site"
           nohup python3 -m http.server 8765 --bind 127.0.0.1 > /dev/null 2>&1 &
           sleep 2
           curl -sf -o /dev/null http://127.0.0.1:8765/barakah.html
