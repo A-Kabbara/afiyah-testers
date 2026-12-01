@@ -485,5 +485,102 @@
       "theme": "light",
       "increase_contrast": true
     }
+  },
+  {
+    "id": "aisha",
+    "platform": "web",
+    "profile": "Primary school teacher, 29, Toronto. Became Muslim two years ago, reads no Arabic and knows few of the terms. Careful, reads every explanation, gets lost when a word is not explained.",
+    "goal": "Understand what the app wants from a beginner, learn one short du'a with its meaning, find out what words like dhikr, adhkar and niyyah mean, and earn enough to unlock one app.",
+    "locale": "en-CA",
+    "geo": [
+      43.6532,
+      -79.3832
+    ],
+    "device": {
+      "name": "iPhone 13, Safari (WebKit)",
+      "emulate": "iPhone 13",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "hamza",
+    "platform": "web",
+    "profile": "Delivery driver and father of three, 41, Birmingham. Old cheap Android with a narrow screen, uses the phone in short breaks of two minutes. Sceptical of apps that want his time.",
+    "goal": "In three short visits (reload the page between them) do something useful each time in under two minutes, and check that the app remembers where you were and what you earned.",
+    "locale": "en-GB",
+    "geo": [
+      52.4862,
+      -1.8904
+    ],
+    "device": {
+      "name": "Galaxy S9+, Chrome (Chromium)",
+      "emulate": "Galaxy S9+",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "khadija",
+    "platform": "web",
+    "profile": "Retired pharmacist, 66, Cape Town. Uses a tablet at home, wears reading glasses, wants bigger text, taps slowly and deliberately. Reads Qur'an daily.",
+    "goal": "Make the text bigger in Settings, read a surah in the Qur'an reader, read today's hadith, do the morning or evening adhkar, and check that everything is comfortable on a tablet.",
+    "locale": "en-ZA",
+    "geo": [
+      -33.9249,
+      18.4241
+    ],
+    "device": {
+      "name": "iPad Mini, Safari (WebKit)",
+      "emulate": "iPad Mini",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "omar",
+    "platform": "web",
+    "profile": "High school student, 17, Dubai. Dark mode always, plays mobile games, chases streaks and levels, skips every explanation, quits when something is slow or boring.",
+    "goal": "Find what gives streaks, levels and rewards, get as many Dinars as you can in ten minutes, spend them, and say honestly what is fun and what is boring.",
+    "locale": "en-AE",
+    "geo": [
+      25.2048,
+      55.2708
+    ],
+    "device": {
+      "name": "Pixel 5, Chrome (Chromium)",
+      "emulate": "Pixel 5",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "zainab",
+    "platform": "web",
+    "profile": "Marketing manager, 35, Sydney. Works late, wants to cut Instagram in the evening. Design-minded, notices misaligned things and sloppy wording, reduced motion on.",
+    "goal": "Set the app up to keep you off Instagram tonight: understand the Lock tab and Athan Lock, the price of an unlock, and what happens when you run out. Judge the wording and polish on the way.",
+    "locale": "en-AU",
+    "geo": [
+      -33.8688,
+      151.2093
+    ],
+    "device": {
+      "name": "iPhone 14 Pro, Safari (WebKit)",
+      "emulate": "iPhone 14 Pro",
+      "theme": "light",
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "idris",
+    "platform": "web",
+    "profile": "Software tester, 38, Lagos. Mid-range Android with a big screen, patchy connection. Tries the unusual path on purpose: back button, reload, tapping things twice, leaving flows half-way.",
+    "goal": "Walk every tab the unusual way: leave each flow half-way, use the browser back button, reload in the middle, come back, and report anything that loses state, shows the wrong screen or cannot be left.",
+    "locale": "en-NG",
+    "geo": [
+      6.5244,
+      3.3792
+    ],
+    "device": {
+      "name": "Galaxy A55, Chrome (Chromium)",
+      "emulate": "Galaxy A55",
+      "theme": "light"
+    }
   }
 ]
