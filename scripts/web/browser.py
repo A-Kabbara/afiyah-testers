@@ -220,7 +220,7 @@ class Browser:
 
     def cmd_long_press(self, a):
         x, y = numbers(a[:2])
-        (self.touch if self.engine == "chromium" else self.drag)([(x, y)], hold=1.0)
+        (self.touch if self.engine == "chromium" else self.drag)([(x, y)], hold=2.5)  # Afiyah: the intention hold needs 1.9 s
 
     def cmd_swipe(self, a):
         x1, y1, x2, y2 = numbers(a[:4])
