@@ -521,6 +521,20 @@ jobs:
           GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}
         run: bash scripts/bug_report.sh
 
+      # Afiyah: Vercel previews sit behind a login, so a fix branch is tested by serving it
+      # on the runner itself. web_url = http://127.0.0.1:8765/barakah.html turns this on;
+      # app-under-test.txt names the public repo, the branch and the folder to serve.
+      - name: Serve the app under test from its branch
+        if: startsWith(inputs.web_url, 'http://127.0.0.1:8765')
+        run: |
+          read -r REPO REF DIR < app-under-test.txt
+          git clone -q --depth 1 --branch "$REF" "https://github.com/$REPO.git" "$RUNNER_TEMP/app"
+          cd "$RUNNER_TEMP/app/$DIR"
+          git log --oneline -1
+          nohup python3 -m http.server 8765 --bind 127.0.0.1 > /dev/null 2>&1 &
+          sleep 2
+          curl -sf -o /dev/null http://127.0.0.1:8765/barakah.html
+
       # Hosts of block_hosts are blocked inside the browser (scripts/web/browser.py):
       # the tester is told where a link to one of them would have gone.
       - name: Browser + agent
