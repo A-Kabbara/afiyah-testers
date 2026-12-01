@@ -533,8 +533,7 @@ jobs:
         run: |
           read -r REPO REF DIR < app-under-test.txt
           KEY="$RUNNER_TEMP/app_key"
-          printf '%s
-' "$APP_DEPLOY_KEY" > "$KEY"; chmod 600 "$KEY"
+          echo "$APP_DEPLOY_KEY" > "$KEY"; chmod 600 "$KEY"
           GIT_SSH_COMMAND="ssh -i $KEY -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"             git clone -q --depth 1 --branch "$REF" "git@github.com:$REPO.git" "$RUNNER_TEMP/app"
           rm -f "$KEY"
           git -C "$RUNNER_TEMP/app" log --format=%h -1
