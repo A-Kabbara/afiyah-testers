@@ -53,6 +53,16 @@ Do not report that.
   vowel marks and with odd line breaks. That is the test browser, not the app.
 - The test tool cannot tap twice at the same instant, and a swipe can select text.
 - `scroll` not moving a page while `swipe` does.
+- The salawat sign after the Prophet's name drawn as a small pictogram (test browser font).
+
+## New since the last run: look at these on your way
+- Home has a strip under the greeting: level, a bar to the next level, the streak, and
+  the Dinars earned today. Is it clear? Do its numbers match the balance pill and the toasts?
+- On the Dhikr tab a `long-press` on the circle keeps counting (about 4 counts per
+  long-press). Use it to finish a set faster. Does the count and the payout stay right?
+- A `reload` in the middle of onboarding should carry on at the question you were on.
+  Patient personas: try it once.
+- On a tablet the app should fill the height and use a wider column.
 
 ## What to do
 1. First launch and onboarding until you can use the app. Is it clear what the app is and
