@@ -65,7 +65,8 @@ Do not report that.
 - A `reload` in the middle of onboarding should carry on at the question you were on.
   Patient personas: try it once.
 - On a tablet the app should fill the height and use a wider column.
-- The Dhikr tab's row of phrases has an arrow button at its right end that moves the row on.
+- The Dhikr tab shows a few whole phrase chips and a button at the right that opens the full list.
+- The Lock tab should state the price ONE way: 8 Dinars buy 5 minutes.
 - A `reload` on a page opened from a tab (Daily Hadith, Qur'an, Settings) should return to that page.
 
 ## What to do
