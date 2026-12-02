@@ -53,6 +53,8 @@ Do not report that.
   vowel marks and with odd line breaks. That is the test browser, not the app.
 - The test tool cannot tap twice at the same instant, and a swipe can select text.
 - `scroll` not moving a page while `swipe` does.
+- The free 2-minute unlock on the Lock sheet needs no hold (by design). Dhikr pays once a day (by design).
+- The Home tour restarts if the page is reloaded during it.
 - The salawat sign after the Prophet's name drawn as a small pictogram (test browser font).
 
 ## New since the last run: look at these on your way
@@ -63,6 +65,8 @@ Do not report that.
 - A `reload` in the middle of onboarding should carry on at the question you were on.
   Patient personas: try it once.
 - On a tablet the app should fill the height and use a wider column.
+- The Dhikr tab's row of phrases has an arrow button at its right end that moves the row on.
+- A `reload` on a page opened from a tab (Daily Hadith, Qur'an, Settings) should return to that page.
 
 ## What to do
 1. First launch and onboarding until you can use the app. Is it clear what the app is and
