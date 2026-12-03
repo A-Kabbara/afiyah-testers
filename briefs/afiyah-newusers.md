@@ -72,7 +72,11 @@ Do not report that.
 - The Lock tab's bar counts toward 5 minutes ("3 of 8 Dinars for 5 min") and then says how many
   minutes are ready. App rows say "5 to 15 min a time". Is any wording on the Lock tab still unclear?
 - When you tap Done inside a du'a, a message with the Dinars should show at the top of the du'a.
-- Home's "Done today" list has a "Daily quest bonuses" row. Does the list now add up to "+N today"?
+- Home's "Done today" list (under the Now card, once you have earned something) ends with a row for
+  everything not listed above it. Does the list now add up to "+N today"?
+- The unlock sheet names the price per reason ("8 Dinars to reply or post, 10 to browse"). Clear?
+- Your test browser has NO camera, so the prayer-mat scan cannot work here. That is the test
+  set-up, not the app: do not report it.
 
 ## What to do
 1. First launch and onboarding until you can use the app. Is it clear what the app is and
