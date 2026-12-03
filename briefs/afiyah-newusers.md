@@ -88,6 +88,9 @@ Do not report that.
   balance up to 24 Dinars. A banner and a message announce it, and Home's "Done today" lists it.
   A small dialog ("A welcome gift", with a "Got it" button) opens over the screen at that moment. Did you see it? The gift is only for people who finish onboarding (not Skip),
   and only if the balance is under 24 at that moment.
+- If you switched Athan Lock ON, it takes over the screen when the next athan time arrives in your
+  test clock. That is what the feature does: it is not a bug. Say whether the app warned you clearly
+  enough when you switched it on.
 - Your test browser has NO camera, so the prayer-mat scan cannot work here. That is the test
   set-up, not the app: do not report it.
 
