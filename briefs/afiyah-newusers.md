@@ -75,6 +75,9 @@ Do not report that.
 - Home's "Done today" list (under the Now card, once you have earned something) ends with a row for
   everything not listed above it. Does the list now add up to "+N today"?
 - The unlock sheet names the price per reason ("8 Dinars to reply or post, 10 to browse"). Clear?
+- While the first-day tour is open on Home, a tap on a tab in the bottom bar should leave the tour
+  and open that tab.
+- The answer chips in onboarding are larger now. On a tablet, Large and Extra large text step up further.
 - Your test browser has NO camera, so the prayer-mat scan cannot work here. That is the test
   set-up, not the app: do not report it.
 
