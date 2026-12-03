@@ -78,6 +78,10 @@ Do not report that.
 - While the first-day tour is open on Home, a tap on a tab in the bottom bar should leave the tour
   and open that tab.
 - The answer chips in onboarding are larger now. On a tablet, Large and Extra large text step up further.
+- Explore has a tile "Rijal al-Fajr" (it was BeUp): a small circle that holds each other to Fajr,
+  with a streak card ("Morning N of 40" and mornings in a row). Open it, start a circle, and say
+  whether it is clear what it is, what the 40 means and how the streak works. The friends in the
+  circle are sample names for now: do not report that. Logging only works before sunrise.
 - Your test browser has NO camera, so the prayer-mat scan cannot work here. That is the test
   set-up, not the app: do not report it.
 
