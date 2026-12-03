@@ -82,6 +82,8 @@ Do not report that.
   build a streak toward 40 mornings. Open it, tap "Start my 40", and say whether it is clear what it
   is, what the 40 means and how the streak works. Logging only works between Fajr and sunrise, so
   you will most likely see the closed state: that is expected. Friend groups are not built yet.
+- The Dhikr tab has a row under the counter that opens the morning or evening adhkar set.
+  Can you find it, and does it open the set?
 - Your test browser has NO camera, so the prayer-mat scan cannot work here. That is the test
   set-up, not the app: do not report it.
 
