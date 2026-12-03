@@ -86,7 +86,7 @@ Do not report that.
   Can you find it, and does it open the set?
 - On day one, after a du'a, the hadith and a dhikr set are all done, a one-time WELCOME GIFT tops the
   balance up to 24 Dinars. A banner and a message announce it, and Home's "Done today" lists it.
-  Did you see it announced when the balance jumped? The gift is only for people who finish onboarding (not Skip),
+  Home also keeps a gold-edged card about it until you tap "Got it". Did you see it announced? The gift is only for people who finish onboarding (not Skip),
   and only if the balance is under 24 at that moment.
 - Your test browser has NO camera, so the prayer-mat scan cannot work here. That is the test
   set-up, not the app: do not report it.
