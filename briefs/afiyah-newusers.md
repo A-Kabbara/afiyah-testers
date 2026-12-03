@@ -84,6 +84,9 @@ Do not report that.
   you will most likely see the closed state: that is expected. Friend groups are not built yet.
 - The Dhikr tab has a row under the counter that opens the morning or evening adhkar set.
   Can you find it, and does it open the set?
+- On day one, after a du'a, the hadith and a dhikr set are all done, a one-time WELCOME GIFT tops the
+  balance up to 24 Dinars. A banner and a message announce it, and Home's "Done today" lists it.
+  Did you see it announced when the balance jumped?
 - Your test browser has NO camera, so the prayer-mat scan cannot work here. That is the test
   set-up, not the app: do not report it.
 
