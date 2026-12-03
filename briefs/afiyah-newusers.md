@@ -68,6 +68,11 @@ Do not report that.
 - The Dhikr tab shows a few whole phrase chips and a button at the right that opens the full list.
 - The Lock tab should state the price ONE way: 8 Dinars buy 5 minutes.
 - A `reload` on a page opened from a tab (Daily Hadith, Qur'an, Settings) should return to that page.
+- A `reload` while reading a surah should return to that surah; inside a Settings page, to that page.
+- The Lock tab's bar counts toward 5 minutes ("3 of 8 Dinars for 5 min") and then says how many
+  minutes are ready. App rows say "5 to 15 min a time". Is any wording on the Lock tab still unclear?
+- When you tap Done inside a du'a, a message with the Dinars should show at the top of the du'a.
+- Home's "Done today" list has a "Daily quest bonuses" row. Does the list now add up to "+N today"?
 
 ## What to do
 1. First launch and onboarding until you can use the app. Is it clear what the app is and
