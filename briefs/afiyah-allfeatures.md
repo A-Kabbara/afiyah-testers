@@ -74,8 +74,7 @@ it a 10.
 The Ilm tab in full. Courses (open one course and one lesson). Hadith: today's hadith,
 "Your collection" (open a family and a hadith), the hadith memorise ladder (start it, two
 steps, leave). Seerah Path (one lesson to its end). Du'as: the library (two categories, open
-a du'a, save it with the star, find it under Saved), "By heart". Ponder (one entry to its
-end). Reflection, if you can find it. Ask (the round button on Ilm): ONE question only.
+a du'a, save it with the star, find it under Saved), "By heart". Ask (the round button on Ilm): ONE question only.
 
 ## hamza (Galaxy S9+): time and place
 Prayer Times (every row and control), Qibla (the compass button at the top of Home), Wake
@@ -84,12 +83,15 @@ Week" (the weekly recap, from the bars button beside the heart on Home), the Mas
 (it needs location: say what it shows without it). Look for these from Home, Explore and
 Settings, and say where you found each. Report any time or number that contradicts another.
 
-## idris (Galaxy A55): people, goals and the heart
-Rijal al-Fajr (start the forty, read the rules, reload), Family Circle, the Heart's Room
-(tap the heart on Home), Goals and Islamic Goals (look at everything, add a simple goal by
-hand if a plain form allows it, do NOT press anything that builds a plan), Widgets, any
-feed, friends or leaderboard page. On each: is it clear what it is for, what is real and
-what is a sample, and does it ask for anything a cautious user would not want to give?
+## idris (Galaxy A55): goals, the heart and Rijal al-Fajr
+Rijal al-Fajr (the LAST tile on Explore > Deen: scroll down to it; start the forty, read the
+rules, reload). The Heart's Room (tap the heart on Home: every decoration, every button).
+Goals (Explore > Dunya): the Today, Deen and Dunya tabs, the three "hits", "Lock in", mark a
+hit done, add a simple goal by hand if a plain form allows it, do NOT press anything that
+builds a plan. Evening Reflection and Ponder (both on Explore > Deen). Family Circle,
+Widgets, Leaderboard and Rewards are switched off for launch: do not look for them. On each
+page: is it clear what it is for, what is real and what is a sample, and does it ask for
+anything a cautious user would not want to give?
 
 ## khadija (iPad Mini): Settings and the Qur'an
 First Settings > Appearance > Text size "Large". Then every page of Settings, top to
