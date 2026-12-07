@@ -11,7 +11,7 @@ of their prayer mat. The group has three tabs: **Today** (who is up, their time 
 row, the road to 40) and **Chat**.
 
 The site is open in PREVIEW mode: accounts are not switched on yet, so a stand-in runs inside
-this browser with four SAMPLE friends (Bilal, Yusuf, Hamza, Idris) in a group called "Fajr
+this browser with four SAMPLE friends (Bilal, Yusuf, Musa, Ibrahim) in a group called "Fajr
 brothers". A yellow line says so. Their photos are drawn patterns marked SAMPLE. Do not report
 that the friends are samples, that the code is shown on the screen, or that no e-mail arrives.
 
