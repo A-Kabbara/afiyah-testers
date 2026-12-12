@@ -5,10 +5,11 @@ browser where the site is already open. Use your persona's device and profile, b
 the AREA under your persona id below, not the goal in personas.json.
 
 Afiyah is a web app for Muslims: worship and learning earn "Dinars", and Dinars buy minutes on
-locked apps. It has five tabs at the bottom: Home, Dhikr, Lock, Ilm, Explore. Settings is the
+locked apps. It has four tabs at the bottom: Today, Dhikr, Lock, More. Settings is the
 gear at the top right. This run is about NAVIGATION ONLY: how easy it is to find things, how many
 taps it takes, and what on each screen is redundant or in the way. The owner believes the app is
-"messy and hard to navigate" and has just reorganised it. Tell him whether that is still true.
+"messy, with so much going on" and has just rebuilt it around one idea: your day in one place
+(Today), with everything else under More. Tell him whether it now feels calm and obvious.
 
 The site runs in PREVIEW mode for accounts (a yellow line says so; a sign-in code is shown on
 screen). Do not report that, or that friends are samples.
